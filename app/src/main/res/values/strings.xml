@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Safa Allowlist Guard</string>
+    <string name="accessibility_service_label">Safa Allowlist Guard Monitor</string>
+    <string name="accessibility_service_description">Monitors foreground app switches offline to lock non-allowlisted apps, package installers, Play Store, and protected system settings until the Admin PIN is verified. No data leaves this device.</string>
+    <string name="device_admin_label">Safa Anti-Tamper Admin</string>
+    <string name="device_admin_description">Prevents students from casually uninstalling Safa Allowlist Guard without administrator approval and Admin PIN verification.</string>
+    <string name="lock_activity_label">App Locked</string>
+</resources>
